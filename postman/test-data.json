@@ -1,0 +1,23 @@
+[
+  {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "password": "password123",
+    "expected_status_code": 201,
+    "test_case": "Valid data creation"
+  },
+  {
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "password": "superSecret456",
+    "expected_status_code": 201,
+    "test_case": "Another valid user"
+  },
+  {
+    "name": "",
+    "email": "invalid-email",
+    "password": "123",
+    "expected_status_code": 400,
+    "test_case": "All fields are required"
+  }
+]
